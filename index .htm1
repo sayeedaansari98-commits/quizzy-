@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QuizVerse Pro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #F8F7F4;
+      text-align: center;
+      color: #333;
+    }
+
+    h1 { color: #6D6875; margin-top: 20px; }
+
+    .btn {
+      display: block;
+      margin: 10px auto;
+      padding: 15px;
+      width: 260px;
+      border-radius: 20px;
+      border: none;
+      background: white;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      cursor: pointer;
+    }
+
+    .btn:hover { background: #A8DADC; color: white; }
+
+    #quizBox { display: none; }
+
+    .option {
+      display: block;
+      margin: 10px auto;
+      padding: 12px;
+      width: 250px;
+      border-radius: 15px;
+      border: none;
+      background: #fff;
+      cursor: pointer;
+    }
+
+    .option:hover { background: #F1C0E8; }
+
+    #timer { font-weight: bold; margin-top: 10px; }
+  </style>
+</head>
+
+<body>
+
+<h1>QuizVerse Pro ✨</h1>
+<p>Play. Learn. Win. 🧠</p>
+
+<div id="home
